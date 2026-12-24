@@ -1,0 +1,23 @@
+PP Camera
+Copyright (C) 2026 paipai_paipai (派派 / paddy)
+SPDX-License-Identifier: GPL-3.0-only
+
+Author / 创作者
+https://github.com/Blankyuu
+https://space.bilibili.com/1378769696
+
+Guide / 引路人
+moepus · https://github.com/MoePus/
+
+Early research reference / 早期摄影技术研究参考
+Dream Studio by Min-Verstappen0530 and contributors
+https://github.com/Min-Verstappen0530/Dream-Studio/releases
+Revision reviewed: d381a22ed4b3aea62abc96260de61a43050fa0aa
+感谢 Dream Studio 开发者公开摄影采集与 DNG 实现供研究。
+Acknowledgement of research does not imply endorsement.
+
+PP Camera is free software under the GNU General Public License version 3 only.
+It is provided without warranty. See LICENSE for the complete terms.
+This notice covers PP Camera code and its own resources. Minecraft, NeoForge,
+third-party mods and shader packs retain their respective rights and licenses.
+This mod does not claim ownership of player photographs.
